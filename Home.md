@@ -5,4 +5,5 @@
  contain the data filtered from the first sheet and they don't have a column for sex. Also the age average for both
  sheets is computed(using excel formula).
 
-<a href="https://i.imgur.com/zj1PaLh.png">link text</a>
+<img src="https://i.imgur.com/zj1PaLh.png" 
+alt="Cheetah!" />
